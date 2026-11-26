@@ -1,0 +1,17 @@
+run,task,mode,text,effort,tokens,tool_uses,duration_ms
+r1-low,r1,enc,hi,low,88398,4,122439
+r1-medium,r1,enc,hi,medium,95640,4,171482
+r1-high,r1,enc,hi,high,99155,4,196127
+r1-xhigh,r1,enc,hi,xhigh,106866,4,252486
+r2-low,r2,enc,no no no,low,158604,11,744766
+r2-medium,r2,enc,no no no,medium,172106,11,837153
+r2-high,r2,enc,no no no,high,191412,10,973569
+r2-xhigh,r2,enc,no no no,xhigh,240205,10,1344592
+r3-low,r3,dec,zk zk zk,low,151574,11,758218
+r3-medium,r3,dec,zk zk zk,medium,,,226000
+r5-low,r5,enc-probe,deep chars 89-90,low,121189,5,351879
+r5-high,r5,enc-probe,deep chars 89-90,high,143034,5,515255
+r3-high,r3,dec,zk zk zk,high,188604,10,1046587
+r3-xhigh,r3,dec,zk zk zk,xhigh,222971,10,1288595
+r4-high,r4,enc-handoff,no no no yes,high,192175,14,778700
+r6-medium,r6,dec-recovery,zk zk zk (resumed at character 3),medium,169770,10,710023

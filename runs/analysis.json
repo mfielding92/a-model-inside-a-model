@@ -1,0 +1,618 @@
+{
+ "r1-low": {
+  "bits": 16,
+  "found": 16,
+  "clean_prefix": 16,
+  "values": 944,
+  "wrong_values": 0,
+  "bad_bits": 0,
+  "first": null,
+  "mism": [],
+  "char_done_s": [
+   60,
+   118
+  ]
+ },
+ "r1-medium": {
+  "bits": 16,
+  "found": 16,
+  "clean_prefix": 16,
+  "values": 944,
+  "wrong_values": 0,
+  "bad_bits": 0,
+  "first": null,
+  "mism": [],
+  "char_done_s": [
+   147,
+   167
+  ]
+ },
+ "r1-high": {
+  "bits": 16,
+  "found": 16,
+  "clean_prefix": 16,
+  "values": 944,
+  "wrong_values": 0,
+  "bad_bits": 0,
+  "first": null,
+  "mism": [],
+  "char_done_s": [
+   171,
+   191
+  ]
+ },
+ "r1-xhigh": {
+  "bits": 16,
+  "found": 16,
+  "clean_prefix": 16,
+  "values": 944,
+  "wrong_values": 0,
+  "bad_bits": 0,
+  "first": null,
+  "mism": [],
+  "char_done_s": [
+   124,
+   244
+  ]
+ },
+ "r2-low": {
+  "bits": 64,
+  "found": 64,
+  "clean_prefix": 58,
+  "values": 3776,
+  "wrong_values": 68,
+  "bad_bits": 6,
+  "first": [
+   59,
+   [
+    "err",
+    "w_new"
+   ]
+  ],
+  "mism": [
+   [
+    59,
+    [
+     "err",
+     "w_new"
+    ]
+   ],
+   [
+    60,
+    [
+     "w",
+     "dot",
+     "w_new"
+    ]
+   ],
+   [
+    61,
+    [
+     "w",
+     "dot",
+     "w_new"
+    ]
+   ]
+  ],
+  "char_done_s": [
+   86,
+   157,
+   231,
+   334,
+   443,
+   561,
+   751,
+   751
+  ]
+ },
+ "r2-medium": {
+  "bits": 64,
+  "found": 64,
+  "clean_prefix": 56,
+  "values": 3776,
+  "wrong_values": 2,
+  "bad_bits": 1,
+  "first": [
+   57,
+   [
+    "states"
+   ]
+  ],
+  "mism": [
+   [
+    57,
+    [
+     "states"
+    ]
+   ]
+  ],
+  "char_done_s": [
+   102,
+   178,
+   261,
+   367,
+   507,
+   624,
+   729,
+   846
+  ]
+ },
+ "r2-high": {
+  "bits": 64,
+  "found": 64,
+  "clean_prefix": 64,
+  "values": 3776,
+  "wrong_values": 0,
+  "bad_bits": 0,
+  "first": null,
+  "mism": [],
+  "char_done_s": [
+   125,
+   209,
+   286,
+   410,
+   553,
+   698,
+   831,
+   978
+  ]
+ },
+ "r2-xhigh": {
+  "bits": 64,
+  "found": 64,
+  "clean_prefix": 64,
+  "values": 3776,
+  "wrong_values": 0,
+  "bad_bits": 0,
+  "first": null,
+  "mism": [],
+  "char_done_s": [
+   144,
+   250,
+   339,
+   493,
+   666,
+   870,
+   1048,
+   1345
+  ]
+ },
+ "r3-low": {
+  "bits": 64,
+  "found": 64,
+  "clean_prefix": 64,
+  "values": 3776,
+  "wrong_values": 0,
+  "bad_bits": 0,
+  "first": null,
+  "mism": [],
+  "char_done_s": [
+   67,
+   133,
+   194,
+   280,
+   387,
+   506,
+   621,
+   742
+  ]
+ },
+ "r3-medium": {
+  "bits": 64,
+  "found": 24,
+  "clean_prefix": 16,
+  "values": 1416,
+  "wrong_values": 22,
+  "bad_bits": 8,
+  "first": [
+   17,
+   [
+    "x2"
+   ]
+  ],
+  "mism": [
+   [
+    17,
+    [
+     "x2"
+    ]
+   ],
+   [
+    18,
+    [
+     "xmid",
+     "x1",
+     "x2"
+    ]
+   ],
+   [
+    19,
+    [
+     "xmid",
+     "x1",
+     "x2"
+    ]
+   ]
+  ],
+  "char_done_s": [
+   61,
+   134,
+   200
+  ]
+ },
+ "r3-high": {
+  "bits": 64,
+  "found": 64,
+  "clean_prefix": 64,
+  "values": 3776,
+  "wrong_values": 0,
+  "bad_bits": 0,
+  "first": null,
+  "mism": [],
+  "char_done_s": [
+   79,
+   163,
+   249,
+   362,
+   503,
+   691,
+   860,
+   1031
+  ]
+ },
+ "r3-xhigh": {
+  "bits": 64,
+  "found": 64,
+  "clean_prefix": 64,
+  "values": 3776,
+  "wrong_values": 0,
+  "bad_bits": 0,
+  "first": null,
+  "mism": [],
+  "char_done_s": [
+   110,
+   225,
+   332,
+   496,
+   702,
+   924,
+   1117,
+   1275
+  ]
+ },
+ "r4": {
+  "bits": 32,
+  "found": 32,
+  "clean_prefix": 32,
+  "values": 1888,
+  "wrong_values": 0,
+  "bad_bits": 0,
+  "first": null,
+  "mism": [],
+  "char_done_s": [
+   234,
+   425,
+   621,
+   778
+  ]
+ },
+ "r5-low": {
+  "bits": 16,
+  "found": 16,
+  "clean_prefix": 4,
+  "values": 944,
+  "wrong_values": 366,
+  "bad_bits": 12,
+  "first": [
+   709,
+   [
+    "y",
+    "x1",
+    "x2",
+    "out",
+    "err",
+    "w_new",
+    "P_new",
+    "hist_new"
+   ]
+  ],
+  "mism": [
+   [
+    709,
+    [
+     "y",
+     "x1",
+     "x2",
+     "out",
+     "err",
+     "w_new",
+     "P_new",
+     "hist_new"
+    ]
+   ],
+   [
+    710,
+    [
+     "w",
+     "dot",
+     "pr",
+     "pc",
+     "xmid",
+     "x1",
+     "x2",
+     "out",
+     "err",
+     "w_new"
+    ]
+   ],
+   [
+    711,
+    [
+     "p12",
+     "st",
+     "w",
+     "dot",
+     "pr",
+     "pc",
+     "xmid",
+     "x1",
+     "x2",
+     "out",
+     "err",
+     "w_new",
+     "P_new"
+    ]
+   ]
+  ],
+  "char_done_s": [
+   338,
+   350
+  ]
+ },
+ "r5-high": {
+  "bits": 16,
+  "found": 16,
+  "clean_prefix": 16,
+  "values": 944,
+  "wrong_values": 0,
+  "bad_bits": 0,
+  "first": null,
+  "mism": [],
+  "char_done_s": [
+   503,
+   517
+  ]
+ },
+ "r6-medium": {
+  "bits": 48,
+  "found": 48,
+  "clean_prefix": 1,
+  "values": 2832,
+  "wrong_values": 5,
+  "bad_bits": 5,
+  "first": [
+   18,
+   [
+    "err"
+   ]
+  ],
+  "mism": [
+   [
+    18,
+    [
+     "err"
+    ]
+   ],
+   [
+    20,
+    [
+     "err"
+    ]
+   ],
+   [
+    21,
+    [
+     "err"
+    ]
+   ]
+  ],
+  "char_done_s": [
+   105,
+   208,
+   331,
+   465,
+   588,
+   705
+  ]
+ },
+ "agree_r2": {
+  "fields": 1152,
+  "identical": 1127
+ },
+ "agree_r3": {
+  "fields": 1152,
+  "identical": 1152
+ },
+ "ops_128": [
+  116,
+  112,
+  116,
+  184,
+  184,
+  184,
+  185,
+  243,
+  256,
+  256,
+  253,
+  243,
+  256,
+  256,
+  256,
+  252,
+  283,
+  312,
+  319,
+  295,
+  323,
+  328,
+  328,
+  328,
+  328,
+  319,
+  285,
+  320,
+  308,
+  262,
+  403,
+  465,
+  450,
+  393,
+  465,
+  455,
+  463,
+  442,
+  472,
+  472,
+  472,
+  472,
+  464,
+  400,
+  468,
+  464,
+  439,
+  430,
+  470,
+  469,
+  467,
+  467,
+  468,
+  441,
+  467,
+  466,
+  421,
+  451,
+  469,
+  452,
+  419,
+  410,
+  471,
+  467,
+  427,
+  464,
+  466,
+  465,
+  435,
+  472,
+  468,
+  459,
+  456,
+  472,
+  468,
+  468,
+  466,
+  468,
+  455,
+  440,
+  471,
+  462,
+  426,
+  464,
+  453,
+  459,
+  413,
+  416,
+  469,
+  465,
+  393,
+  468,
+  471,
+  460,
+  451,
+  466,
+  467,
+  445,
+  464,
+  462,
+  470,
+  462,
+  472,
+  462,
+  450,
+  434,
+  452,
+  458,
+  472,
+  469,
+  442,
+  472,
+  466,
+  416,
+  460,
+  469,
+  459,
+  417,
+  424,
+  470,
+  465,
+  429,
+  466,
+  454,
+  460,
+  452,
+  457,
+  451
+ ],
+ "ops_nonono": [
+  116,
+  112,
+  113,
+  186,
+  260,
+  325,
+  326,
+  328
+ ],
+ "ops_zk": [
+  116,
+  112,
+  116,
+  185,
+  258,
+  324,
+  328,
+  326
+ ],
+ "size_cmp": [
+  {
+   "chars": 8,
+   "lpaq1e_coded": 8,
+   "lpaq1_coded": 8
+  },
+  {
+   "chars": 16,
+   "lpaq1e_coded": 16,
+   "lpaq1_coded": 15
+  },
+  {
+   "chars": 32,
+   "lpaq1e_coded": 32,
+   "lpaq1_coded": 27
+  },
+  {
+   "chars": 64,
+   "lpaq1e_coded": 49,
+   "lpaq1_coded": 42
+  },
+  {
+   "chars": 96,
+   "lpaq1e_coded": 67,
+   "lpaq1_coded": 56
+  },
+  {
+   "chars": 128,
+   "lpaq1e_coded": 88,
+   "lpaq1_coded": 71
+  }
+ ]
+}
